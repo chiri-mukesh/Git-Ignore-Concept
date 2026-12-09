@@ -1,0 +1,7 @@
+
+*.css 
+## for ignore CSS files
+app.js
+## for ignore app.js file
+passwords/           
+## for ignore password folder or directory
